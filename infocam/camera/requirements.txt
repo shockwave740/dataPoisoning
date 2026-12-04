@@ -1,0 +1,13 @@
+# INFOCAM kit: Windows / macOS / Linux / Raspberry Pi OS 64-bit, Python 3.10-3.13
+opencv-python>=4.8,<5        # camera + face finding + windows. NOT 5.x. On a screenless Pi use opencv-python-headless<5
+numpy                        # image math
+onnxruntime                  # runs the face-detector model (SCRFD). Models come from ../scrubber/get_models.py
+piexif                       # reads/strips/writes photo metadata (EXIF)
+imageio-ffmpeg               # bundled ffmpeg, only for video clips and voice memos
+cryptography                 # encrypted vault for uncovered originals
+PyWavelets                   # needed by the --sign ownership mark
+Pillow                       # needed by the --sign ownership mark
+# The mark itself is installed separately WITHOUT its dependencies, because it would otherwise
+# pull in torch (2+ GB) and OpenCV 5. marks.py works without torch:
+#   pip install --no-deps invisible-watermark
+# Pi only: picamera2 and gpiozero come preinstalled with Raspberry Pi OS (make the venv with --system-site-packages)

@@ -1,0 +1,10 @@
+# The Scrubber - laptop + Raspberry Pi (64-bit OS)
+opencv-python>=4.8,<5      # NOT 5.x: OpenCV 5 dropped the Haar cascade API. Use opencv-python-headless<5 on a screenless Pi.
+numpy
+cryptography               # vault: RSA-OAEP + AES-256-GCM
+imageio-ffmpeg             # bundled ffmpeg binary, no system install needed
+# measurement harness only
+onnxruntime                # runs the SCRFD + ArcFace adversary models
+matplotlib                 # report charts
+# optional: speech-recognition adversary for measure.py audio
+# vosk

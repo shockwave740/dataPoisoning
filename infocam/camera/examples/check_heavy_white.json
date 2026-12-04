@@ -1,0 +1,67 @@
+{
+  "faces": {
+    "lossless": {
+      "faces": 49,
+      "still_detected_pct": 0.0,
+      "still_identified_pct": 4.1,
+      "max_cos": 0.928
+    },
+    "75": {
+      "faces": 49,
+      "still_detected_pct": 0.0,
+      "still_identified_pct": 4.1,
+      "max_cos": 0.895
+    },
+    "40": {
+      "faces": 49,
+      "still_detected_pct": 0.0,
+      "still_identified_pct": 4.1,
+      "max_cos": 0.846
+    }
+  },
+  "files": [
+    {
+      "source": "clip_with_voice.mp4",
+      "output": "ic_d11c354838.mp4",
+      "meta_before": {
+        "creation_time": "2026-11-17T14:22:05.000000Z",
+        "encoder": "Lavc60.31.102 libx264",
+        "location-eng": "+40.0100-105.2700/",
+        "location": "+40.0100-105.2700/"
+      },
+      "meta_after": {},
+      "faces_in_original": 43
+    },
+    {
+      "source": "memo.wav",
+      "output": "ic_0e7263a2c1.m4a",
+      "meta_before": {},
+      "meta_after": {
+        "encoder": "Lavf63.1.102"
+      }
+    },
+    {
+      "source": "ty_photo.jpg",
+      "output": "ic_949d4a7ab1.jpg",
+      "meta_before": {},
+      "meta_after": {},
+      "faces_in_original": 3
+    },
+    {
+      "source": "ty_photo_with_gps.jpg",
+      "output": "ic_51557c7bd5.jpg",
+      "meta_before": {
+        "make": "TestPhoneCo",
+        "model": "Model X",
+        "time": "2026:11:17 14:22:05",
+        "gps": [
+          40.01,
+          -105.27
+        ]
+      },
+      "meta_after": {},
+      "faces_in_original": 3
+    }
+  ],
+  "real_gps_leaked_in": []
+}

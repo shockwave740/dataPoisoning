@@ -1,0 +1,118 @@
+{
+  "scribble": [
+    {
+      "opacity": 0.01,
+      "attack": "none",
+      "psnr": 49.5,
+      "decoy_words": [],
+      "junk_words": 0,
+      "real_kept": 0.0
+    },
+    {
+      "opacity": 0.01,
+      "attack": "jpeg75",
+      "psnr": 49.5,
+      "decoy_words": [],
+      "junk_words": 0,
+      "real_kept": 0.0
+    },
+    {
+      "opacity": 0.03,
+      "attack": "none",
+      "psnr": 40.3,
+      "decoy_words": [],
+      "junk_words": 0,
+      "real_kept": 0.0
+    },
+    {
+      "opacity": 0.03,
+      "attack": "jpeg75",
+      "psnr": 40.3,
+      "decoy_words": [],
+      "junk_words": 0,
+      "real_kept": 0.0
+    },
+    {
+      "opacity": 0.05,
+      "attack": "none",
+      "psnr": 35.8,
+      "decoy_words": [],
+      "junk_words": 0,
+      "real_kept": 0.0
+    },
+    {
+      "opacity": 0.05,
+      "attack": "jpeg75",
+      "psnr": 35.8,
+      "decoy_words": [],
+      "junk_words": 0,
+      "real_kept": 0.0
+    },
+    {
+      "opacity": 0.1,
+      "attack": "none",
+      "psnr": 29.7,
+      "decoy_words": [],
+      "junk_words": 0,
+      "real_kept": 0.0
+    },
+    {
+      "opacity": 0.1,
+      "attack": "jpeg75",
+      "psnr": 29.7,
+      "decoy_words": [],
+      "junk_words": 0,
+      "real_kept": 0.0
+    },
+    {
+      "opacity": 0.2,
+      "attack": "none",
+      "psnr": 23.7,
+      "decoy_words": [],
+      "junk_words": 0,
+      "real_kept": 0.0
+    },
+    {
+      "opacity": 0.2,
+      "attack": "jpeg75",
+      "psnr": 23.7,
+      "decoy_words": [],
+      "junk_words": 1,
+      "real_kept": 0.0
+    },
+    {
+      "opacity": 0.4,
+      "attack": "none",
+      "psnr": 17.7,
+      "decoy_words": [
+        "sample",
+        "kitchen",
+        "receipt",
+        "receipt"
+      ],
+      "junk_words": 14,
+      "real_kept": 0.0
+    },
+    {
+      "opacity": 0.4,
+      "attack": "jpeg75",
+      "psnr": 17.7,
+      "decoy_words": [
+        "sample",
+        "kitchen",
+        "receipt",
+        "receipt"
+      ],
+      "junk_words": 12,
+      "real_kept": 0.0
+    }
+  ],
+  "watermark": {
+    "none": 1.0,
+    "jpeg75": 1.0,
+    "jpeg40": 0.406,
+    "resize50%": 1.0,
+    "noise+denoise": 0.938,
+    "unsigned_control": 0.594
+  }
+}
